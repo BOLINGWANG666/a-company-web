@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://little-shadow-2575.wangfuming666.workers.dev/
