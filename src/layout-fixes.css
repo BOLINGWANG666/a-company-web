@@ -1,0 +1,17 @@
+:root {
+  --page: min(calc(100% - 2rem), 1240px);
+}
+
+.nav-shell {
+  width: min(calc(100% - 2rem), 1320px);
+}
+
+@media (max-width: 720px) {
+  :root {
+    --page: min(calc(100% - 1.25rem), 1240px);
+  }
+
+  .nav-shell {
+    width: min(calc(100% - 1rem), 1320px);
+  }
+}

@@ -1,0 +1,8 @@
+@import "./styles.css";
+@import "./layout-fixes.css";
+
+@media (max-width: 480px) {
+  .home-hero h1 {
+    font-size: clamp(2.35rem, 10.5vw, 2.85rem);
+  }
+}
