@@ -7,8 +7,10 @@
     "dev": "npm run build && vite preview --host 127.0.0.1",
     "build": "vite build --config vite.release.config.js && node scripts/copy-assets.mjs && tsx scripts/prerender-release.jsx",
     "preview": "vite preview",
-    "test": "vitest run src/App.route.test.jsx src/seo.test.js",
-    "audit": "npm audit --audit-level=high"
+    "test": "vitest run",
+    "audit": "npm audit --audit-level=high",
+    "deploy:pages": "npm run build && wrangler pages deploy dist --project-name a-company-web --branch main",
+    "deploy:router": "wrangler deploy --config wrangler.jsonc"
   },
   "dependencies": {
     "@gsap/react": "2.1.2",
@@ -26,6 +28,7 @@
     "playwright-core": "1.63.0",
     "tsx": "4.23.13",
     "vite": "8.2.2",
-    "vitest": "5.0.0"
+    "vitest": "5.0.0",
+    "wrangler": "4.129.0"
   }
 }
